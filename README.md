@@ -16,6 +16,7 @@
 - **Desktop & Display Manager:** Xfce 4 + LightDM (*autologin* sesi live)
 - **Toolchain Offline:** VSCodium, `g++` (C++17), `python3`, Thunar, `xfce4-terminal`
 - **Ukuran ISO Final (`eduos-1.0-amd64.iso`):** `5.264 GB` (turun ~15.1% dari ISO sumber `6.199 GB`)
+- **Unduh ISO EduOS Final (Google Drive):** [eduos-1.0-amd64.iso](https://drive.google.com/file/d/12plqHgDF3BhA2OED_XN1X9C672yP4Q-2/view?usp=sharing)
 - **SHA256 ISO Final:** `4dc39d9f8b0302c701a92b5a4c237ed29fa75308ca9b8db00350d9f41785bfc4`
 - **Efisiensi RAM Idle:**
   - VM (`EduOS-Test`, 4 GB RAM): `1527 MiB` → `847 MiB` (v1, **-44.5%**) / `945 MiB` (Final, **-38.1%**)
